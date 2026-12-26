@@ -3,7 +3,13 @@
 A 3D-printed spiral Christmas tree lit by **8 LED noodles** and a **WS2812B star**, driven by a **Seeed Studio XIAO ESP32S3**.
 The XIAO hosts its own **web app** — dim each colour, pick patterns and watch a **live 3D preview** of the tree from your phone.
 
-<p align="center"><img src="images/tree.jpg" width="420" alt="XIAO Noodle Tree lit up"></p>
+### ▶️ [Watch it working (YouTube Short)](https://youtube.com/shorts/lTwiq9BHMDk)
+
+<p align="center">
+  <a href="https://youtube.com/shorts/lTwiq9BHMDk"><img src="https://img.youtube.com/vi/lTwiq9BHMDk/hqdefault.jpg" width="420" alt="Watch the XIAO Noodle Tree on YouTube"></a>
+  &nbsp;
+  <img src="images/tree.jpg" width="300" alt="XIAO Noodle Tree lit up">
+</p>
 
 ---
 
